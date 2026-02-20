@@ -1,0 +1,7 @@
+{
+  "name": "WisdomBooks Marketplace",
+  "description": "A sophisticated bookstore marketplace with multi-role access (Superadmin, Seller, Buyer), featuring real-time chat, order tracking, and sales analytics with a wisdom-themed aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
